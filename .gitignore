@@ -1,0 +1,10 @@
+# Build outputs & proprietary OEM ASAR bundles
+dist/
+*.asar
+*.asar.bak
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
